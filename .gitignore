@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.key
+
+.DS_Store
+.env.*
+data/real/raw/
+data/real/[0-9]*_0x*.json
+data/real/internal/
+data/real/tokentx/
+data/real/screen/
+data/real/candidates.json
+data/real/results/transactions.csv
+data/real-saved-results/

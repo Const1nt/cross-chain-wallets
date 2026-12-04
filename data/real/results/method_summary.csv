@@ -1,0 +1,181 @@
+wallet,chain_id,method,count,value,network
+0x03215d3e5101be77f5fe15ffb32f46aa5053dd64,1,"transfer(address _to, uint256 _value)",1,0.0,Ethereum
+0x1c186d30919bb59dc7140a57952d60bb98466099,1,0x,1,0.0049676,Ethereum
+0x3b30cc62f24183084779dfe4411506fb8b9a0f9d,1,0x,1,0.019400536354524045,Ethereum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,1,"approve(address _spender, uint256 _value)",6,0.0,Ethereum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,1,0x49290c1c,5,7.511999999999999,Ethereum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,1,0xe8017952,5,0.0,Ethereum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,1,"transfer(address _to, uint256 _value)",4,0.0,Ethereum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,42161,"execute(bytes32 execMode,bytes executionCalldata)",1,0.0,Arbitrum
+0x3f0fbe29803e6ae8bcba412ab9019aa690be3649,42161,"transfer(address to, uint256 amount)",1,0.0,Arbitrum
+0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6,1,"transfer(address _to, uint256 _value)",10,0.0,Ethereum
+0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6,1,"approve(address _spender, uint256 _value)",3,0.0,Ethereum
+0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6,1,0xd3e2885c,2,0.0,Ethereum
+0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6,1,"swap(address fromToken, string toToken, string destination, uint256 fromAmount, uint256 minReturnAmount)",1,0.0,Ethereum
+0x54f492aeafd91fd807a5357563629335dd0d28cc,1,"approve(address _spender, uint256 _value)",5,0.0,Ethereum
+0x54f492aeafd91fd807a5357563629335dd0d28cc,1,simpleExecuteSwap(uint256 encodedSwap),1,0.0,Ethereum
+0x54f492aeafd91fd807a5357563629335dd0d28cc,42161,"approve(address spender, uint256 amount)",1,0.0,Arbitrum
+0x54f492aeafd91fd807a5357563629335dd0d28cc,42161,"depositErc20(address depositor,address token,uint256 amount,bytes32 id)",1,0.0,Arbitrum
+0x54f492aeafd91fd807a5357563629335dd0d28cc,42161,"transfer(address to, uint256 amount)",1,0.0,Arbitrum
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,1,"swap(string aggregatorId, address tokenFrom, uint256 amount, bytes data)",20,5.25,Ethereum
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,1,"transfer(address _to, uint256 _value)",3,0.0,Ethereum
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,1,"approve(address _spender, uint256 _value)",2,0.0,Ethereum
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,1,"bridge(string adapterId,address srcToken,uint256 amount,bytes data)",2,1.15,Ethereum
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,137,"bridge(string adapterId,address srcToken,uint256 amount,bytes data)",2,444.97346062554334,Polygon
+0x6f407bb2219dd4600e041133fe997a3f9a5f450e,137,"execute(bytes32 proposalId, bytes actions)",1,0.0,Polygon
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,1,0x49290c1c,2,0.06694515411076862,Ethereum
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,1,0x,1,0.0039,Ethereum
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,1,"transfer(address _to, uint256 _value)",1,0.0,Ethereum
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,42161,0x,1,0.0348946460750144,Arbitrum
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,42161,"approve(address spender, uint256 amount)",1,0.0,Arbitrum
+0x76b4779aa665a47f5cf16a1adceae1ddf449fff5,42161,"depositErc20(address depositor,address token,uint256 amount,bytes32 id)",1,0.0,Arbitrum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,"transfer(address _to, uint256 _value)",20,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,42161,"depositNative(address depositor,bytes32 id)",20,0.26863200547131505,Arbitrum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0x,4,0.1558,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0x0d5f0e3b,4,0.00603,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0xf610d427,4,0.00224,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,commit(bytes32),4,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,"execute(bytes commands,bytes[] inputs,uint256 deadline)",4,0.0043,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,executeBatch(tuple[] data),4,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,"approve(address _spender, uint256 _value)",3,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0xac55ec44,2,0.000799844041744052,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0x42a7db14,1,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,0xe8017952,1,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,"approve(address token,address spender,uint160 amount,uint48 expiration)",1,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,1,mint(),1,0.0,Ethereum
+0x7821f1d95173f214f0ef23069f3a95a29de3f311,42161,0x73971fbd,1,0.0005,Arbitrum
+0x7937d965c8da4d328f9376f91dba0e6a65823d42,1,0x1794958f,1,0.089758732707567,Ethereum
+0x7937d965c8da4d328f9376f91dba0e6a65823d42,42161,"transfer(address to, uint256 amount)",1,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,137,swap(tuple execution),7039,0.0,Polygon
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,swap(tuple execution),1864,46.407751657219606,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,137,"transfer(address dst, uint256 rawAmount)",821,0.0,Polygon
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,swap(tuple execution),618,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0x9871efa4,533,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"transfer(address _to, uint256 _value)",418,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0xf2c42696,213,4.746968179173975,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"execute(tuple[] _calls,bytes32 _quoteId)",202,0.02169510746835287,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"depositERC20(address _l1Token, address _l2Token, uint256 _amount, uint32 _l2Gas, bytes _data)",128,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"transfer(address to, uint256 amount)",110,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"ccipSend(uint64 destinationChainSelector,tuple message)",76,0.019411709056588008,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0x,57,68.21774,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"dagSwapByOrderId(uint256 orderId,tuple baseRequest,tuple[] paths)",49,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"approve(address _spender, uint256 _value)",13,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,requestL2TransactionDirect(tuple _request),6,25.100711530445786,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"transferTokens(address token, uint256 amount, uint16 recipientChain, bytes32 recipient, uint256 arbiterFee, uint32 nonce)",5,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,completeTransfer(bytes encodedVm),4,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"finalizeWithdrawalTransactionExternalProof(tuple _tx,address _proofSubmitter)",4,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"proveWithdrawalTransaction(tuple _tx,uint256 _l2OutputIndex,tuple _outputRootProof,bytes[] _withdrawalProof)",4,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"deposit(address token, uint256 amount, uint256 toId)",4,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"approve(address spender, uint256 amount)",3,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,42161,"batchDepositForBurnWithAuth(tuple _receiveWithAuthorizationData,tuple _depositForBurnData)",3,0.0,Arbitrum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0x571d3dc7,1,0.000360801986165182,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0x609ea081,1,0.5,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,0xd2b431ed,1,0.000128589519066815,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"deposit(address _input, uint256 _amount, uint256 _min_mint_amount)",1,0.0,Ethereum
+0x9abe1355078b45b7e7f42e3f3e40df246139bc7d,1,"execute(bytes32 proposalId, bytes actions)",1,0.0,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"execute(bytes commands,bytes[] inputs,uint256 deadline)",27,11.025095854860627,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"depositV3(address depositor,address recipient,address inputToken,address outputToken,uint256 inputAmount,uint256 outputAmount,uint256 destinationChainId,address exclusiveRelayer,uint32 quoteTimestamp,uint32 fillDeadline,uint32 exclusivityDeadline,bytes message)",22,3.485840616222765,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"execute(bytes32 proposalId, bytes actions)",20,0.0,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"bridge(string adapterId,address srcToken,uint256 amount,bytes data)",8,5.808785251532468,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"transfer(address _to, uint256 _value)",8,0.0,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"approve(address _spender, uint256 _value)",6,0.0,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,0x,4,1.9633816919473956,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,1,"swap(string aggregatorId, address tokenFrom, uint256 amount, bytes data)",3,0.0,Ethereum
+0xa21cb03825589e703bbc07b786d81dd156944314,42161,"deposit(bytes32 poolId,uint256 amount0Desired,uint256 amount1Desired,uint24 rangeWidthBps,uint256 rebalanceDelay,bool autoSnuggleEnabled,bool autoCompoundEnabled,uint256 deadline,address ref)",1,0.0,Arbitrum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,1,"transfer(address _to, uint256 _value)",6,0.0,Ethereum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,1,0x,2,0.0014464482866243232,Ethereum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,1,0x49290c1c,2,0.001629825834263598,Ethereum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,1,"approve(address _spender, uint256 _value)",2,0.0,Ethereum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,1,"execute(bytes commands,bytes[] inputs,uint256 deadline)",1,0.0,Ethereum
+0xa754f47daa6e2bb61110f0003ce793b56f04ad1b,42161,"transfer(address to, uint256 amount)",1,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,multicall(bytes[] data),82,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x2213bc0b,67,759.0133405728857,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"withdraw(tuple marketParams,uint256 assets,uint256 shares,address onBehalf,address receiver)",62,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"approve(address _spender, uint256 _value)",43,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"receiveMessage(bytes message,bytes attestation)",27,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"transfer(address _to, uint256 _value)",22,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x8e0250ee,19,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"borrow(address asset, uint256 amount, uint256 interestRateMode, uint16 referralCode, address onBehalfOf)",14,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"withdraw(address token, uint256 amount, address destination)",13,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"repayWithPermit(address asset, uint256 amount, uint256 rateMode, address onBehalfOf, uint256 deadline, uint8 permitV, bytes32 permitR, bytes32 permitS)",10,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xa4d5ece4,9,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"buyGem(address usr, uint256 gemAmt)",9,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"repay(address _owner, uint256 _pid, uint256 _amount, address _payer)",7,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"sellGem(address usr, uint256 gemAmt)",7,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"send(tuple _sendParam,tuple _fee,address _refundAddress)",6,2.445644794237e-06,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"supply(address asset, uint256 amount, address onBehalfOf, uint16 referralCode)",6,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"vaultBundlesV1Deposit(address vault,uint256 assets,uint256 maxSharePriceE27,tuple assetPermit,uint256 referralFeePct,address referralFeeRecipient,uint256 deadline)",6,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x,5,622.045,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x827d6bd8,5,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xc0229fe8,5,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"claim(address[] users, address[] tokens, uint256[] amounts, bytes32[][] proofs)",5,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"approve(address spender, uint256 amount)",5,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"exec(address operator,address token,uint256 amount,address target,bytes data)",5,0.005695403575054775,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,cooldownShares(uint256 shares),4,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,multicall(tuple[] calls),4,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,unstake(address vault),4,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,withdraw(uint256 amount),4,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x6bbba4e0,3,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x932084a8,3,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"stake(uint256 planCode, uint256 capitalAmount, bytes32 inviterCode)",3,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"withdraw(uint256 _amount, bytes32 _pubkeyHash)",3,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"withdraw(uint256 _pid, uint256 _amount, address _ref)",3,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x5bb67a05,2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x5bf4ef06,2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xb1268765,2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"depositETH(address lendingPool, address onBehalfOf, uint16 referralCode)",2,609.05,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"mintPyFromToken(address receiver,address YT,uint256 minPyOut,tuple input)",2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"supplyWithPermit(address asset, uint256 amount, address onBehalfOf, uint16 referralCode, uint256 deadline, uint8 permitV, bytes32 permitR, bytes32 permitS)",2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"withdraw(uint256 _pollId, uint256 _vote, bytes32 _salt)",2,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,137,"approve(address spender, uint256 rawAmount)",2,0.0,Polygon
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,137,"depositForBurn(uint256 amount,uint32 destinationDomain,bytes32 mintRecipient,address burnToken,bytes32 destinationCaller,uint256 maxFee,uint32 minFinalityThreshold)",2,0.0,Polygon
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,multicall(bytes[] data),2,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x04f61a95,1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0x571d3dc7,1,0.0002515203282432,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xb94c3609,1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xcd34af87,1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,0xde642119,1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"claim(address _user, address[] rewardTokens, uint256[] _totalClaimableAmount, bytes32[][] _merkleProofs)",1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"createRetryableTicket(address destAddr, uint256 l2CallValue, uint256 maxSubmissionCost, address excessFeeRefundAddress, address callValueRefundAddress, uint256 maxGas, uint256 gasPriceBid, bytes data)",1,0.0200588091737664,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"deposit(uint256 _value, address _addr, bool _claim_rewards)",1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"redeemSyToToken(address receiver,address SY,uint256 netSyIn,tuple output)",1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"stake(uint256 _amount, bytes32 _referralCode)",1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,1,"wrap(address shareholder, uint256 amount)",1,0.0,Ethereum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"claim(address[] users,address[] tokens,uint256[] amounts,bytes32[][] proofs)",1,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"deposit(uint256 amount, address to)",1,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"transfer(address to, uint256 amount)",1,0.0,Arbitrum
+0xad8bf9037834a6987ceab4763710971a8cfd11b7,42161,"vaultExitBundlesV1ForceWithdrawVaultV2(address vault,address adapter,uint256 exitAssets,uint256 minSharePriceE27,tuple sharesPermit,uint256 referralFeePct,address referralFeeRecipient,uint256 deadline)",1,0.0,Arbitrum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,1,"bridge(string adapterId,address srcToken,uint256 amount,bytes data)",5,0.27443130651374653,Ethereum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,1,0x,1,0.0035,Ethereum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,1,"approve(address _spender, uint256 _value)",1,0.0,Ethereum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,1,"swap(string aggregatorId, address tokenFrom, uint256 amount, bytes data)",1,0.0,Ethereum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,42161,"approve(address spender, uint256 amount)",1,0.0,Arbitrum
+0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d,42161,"bridge(string adapterId,address srcToken,uint256 amount,bytes data)",1,0.0,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,"approve(address _spender, uint256 _value)",6,0.0,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,swap(tuple execution),5,0.0,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,0x49290c1c,3,0.068,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,0x0c307f76,2,0.0,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,"approve(address spender, uint256 amount)",2,0.0,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,"batchDepositForBurnWithAuth(tuple _receiveWithAuthorizationData,tuple _depositForBurnData)",2,0.0,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,"transfer(address to, uint256 amount)",2,0.0,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,0x,1,0.2718441072765774,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,1,"transfer(address _to, uint256 _value)",1,0.0,Ethereum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,0x,1,0.045739223532506916,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,"depositErc20(address depositor,address token,uint256 amount,bytes32 id)",1,0.0,Arbitrum
+0xd562cd6979c9a031f71f95424426e589c2f4df77,42161,"startBridgeTokensViaAcrossV4(tuple _bridgeData,tuple _acrossData)",1,0.0,Arbitrum
+0xdba14f8f054b11fe25c3dc0181092db12b578674,1,0x,1,0.201543482595141,Ethereum
+0xe976da8f8b4b2e5947764576cb0b230fc5645fb7,1,0x,1,0.000160767524790993,Ethereum
+0xf96b5ff95c512922a4997eda728e68c6d22b45e5,1,"execute(bytes32 proposalId, bytes actions)",14,0.0,Ethereum
+0xf96b5ff95c512922a4997eda728e68c6d22b45e5,1,"depositV3(address depositor,address recipient,address inputToken,address outputToken,uint256 inputAmount,uint256 outputAmount,uint256 destinationChainId,address exclusiveRelayer,uint32 quoteTimestamp,uint32 fillDeadline,uint32 exclusivityDeadline,bytes message)",3,0.8814385490208791,Ethereum
+0xf96b5ff95c512922a4997eda728e68c6d22b45e5,1,"transfer(address _to, uint256 _value)",3,0.0,Ethereum
+0xf96b5ff95c512922a4997eda728e68c6d22b45e5,1,"execute(bytes commands,bytes[] inputs,uint256 deadline)",1,0.0,Ethereum
+0xf96b5ff95c512922a4997eda728e68c6d22b45e5,137,"bulkTransfer(tuple[] items,bytes32 conduitKey)",1,0.0,Polygon
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,0x,3,4.34,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,0x2213bc0b,2,0.54,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,0x49290c1c,1,3.4905454438823242,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,0xcd6e13f7,1,4.322334384429966,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,"approve(address _spender, uint256 _value)",1,0.0,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,"fulfillAvailableAdvancedOrders(tuple[] advancedOrders, tuple[] criteriaResolvers, tuple[][] offerFulfillments, tuple[][] considerationFulfillments, bytes32 fulfillerConduitKey, address recipient, uint256 maximumFulfilled)",1,3.379,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,1,"transfer(address _to, uint256 _value)",1,0.0,Ethereum
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,137,"approve(address spender, uint256 rawAmount)",1,0.0,Polygon
+0xf9bbb08373ef7367987985bdd8dfb8b4a6569029,137,"exec(address operator,address token,uint256 amount,address target,bytes data)",1,0.0,Polygon

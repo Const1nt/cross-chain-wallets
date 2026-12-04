@@ -1,0 +1,1492 @@
+{
+  "kind": "real",
+  "complete": true,
+  "start": "2026-09-01",
+  "end": "2026-12-01",
+  "chains": {
+    "1": "Ethereum",
+    "137": "Polygon",
+    "42161": "Arbitrum"
+  },
+  "endpoints": [
+    "normal",
+    "internal",
+    "tokentx"
+  ],
+  "wallets": [
+    "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+    "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+    "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+    "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+    "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+    "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+    "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+    "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+    "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+    "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+    "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+    "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+    "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+    "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+    "0xa21cb03825589e703bbc07b786d81dd156944314",
+    "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+    "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+    "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+    "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+    "0x1c186d30919bb59dc7140a57952d60bb98466099"
+  ],
+  "coverage": [
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 502
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 4
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 24
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 3405
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 7861
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1001
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 3
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 8
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 5
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 6
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 3
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 10
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 12
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 3
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 16
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 19
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 205
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 5
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 309
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 2
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 5
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1727
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 4
+    },
+    {
+      "address": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 49
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 5084
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 15457
+    },
+    {
+      "address": "0x9abe1355078b45b7e7f42e3f3e40df246139bc7d",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2524
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7937d965c8da4d328f9376f91dba0e6a65823d42",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x76b4779aa665a47f5cf16a1adceae1ddf449fff5",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 3
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x54f492aeafd91fd807a5357563629335dd0d28cc",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 7
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 4
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xb0d497a6cff14e0a0079d5feff0c51c929f5fc8d",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 12
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 2
+    },
+    {
+      "address": "0xf9bbb08373ef7367987985bdd8dfb8b4a6569029",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 14
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 1
+    },
+    {
+      "address": "0xa754f47daa6e2bb61110f0003ce793b56f04ad1b",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 61
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x4a79de9d06cd8847b43dd5df4b06d3cb4f3e88b6",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 22
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 1
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 19
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 11
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 26
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 30
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 3
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 56
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 22
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 114
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 1,
+      "endpoint": "normal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 137,
+      "endpoint": "normal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 42161,
+      "endpoint": "normal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 10
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 1
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 5
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 39
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 1
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 1,
+      "endpoint": "internal",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 137,
+      "endpoint": "internal",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 42161,
+      "endpoint": "internal",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 35
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xf96b5ff95c512922a4997eda728e68c6d22b45e5",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 32
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xd562cd6979c9a031f71f95424426e589c2f4df77",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 36
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 108
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3f0fbe29803e6ae8bcba412ab9019aa690be3649",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 17
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 38
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 3
+    },
+    {
+      "address": "0x6f407bb2219dd4600e041133fe997a3f9a5f450e",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 1537
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x7821f1d95173f214f0ef23069f3a95a29de3f311",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 2
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 117
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xa21cb03825589e703bbc07b786d81dd156944314",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 7
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x3b30cc62f24183084779dfe4411506fb8b9a0f9d",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xdba14f8f054b11fe25c3dc0181092db12b578674",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0xe976da8f8b4b2e5947764576cb0b230fc5645fb7",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 2
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x03215d3e5101be77f5fe15ffb32f46aa5053dd64",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 1,
+      "endpoint": "tokentx",
+      "startblock": 25878705,
+      "endblock": 26531541,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 137,
+      "endpoint": "tokentx",
+      "startblock": 93010515,
+      "endblock": 98251810,
+      "records": 0
+    },
+    {
+      "address": "0x1c186d30919bb59dc7140a57952d60bb98466099",
+      "chain_id": 42161,
+      "endpoint": "tokentx",
+      "startblock": 500455225,
+      "endblock": 528989331,
+      "records": 0
+    }
+  ],
+  "selection": {
+    "candidates": 525,
+    "screened_pairs": 550,
+    "selected": 20,
+    "by_chain_count": {
+      "3": 2,
+      "2": 13,
+      "1": 5
+    },
+    "note": "20 addresses: two 3-network, thirteen 2-network and five 1-network baseline addresses",
+    "seed": 42
+  }
+}
